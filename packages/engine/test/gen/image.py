@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-only
-# Copyright (C) 2026 effe.exe and RiftEye contributors
+# Copyright (C) 2026 effe.exe and Wardeye contributors
 """What Pillow makes of the picture operations src/image.ts ports, for its tests.
 
     . ml/.venv/bin/activate

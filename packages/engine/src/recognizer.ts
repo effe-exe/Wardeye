@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-only
-// Copyright (C) 2026 effe.exe and RiftEye contributors
+// Copyright (C) 2026 effe.exe and Wardeye contributors
 //
 // The live recogniser, ported from ml/rifteye_ml/live/pipeline.py: cards found, tracked and named frame by frame, as
 // a stream plays.
