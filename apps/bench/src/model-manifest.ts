@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-only
-// Copyright (C) 2026 effe.exe and RiftEye contributors
+// Copyright (C) 2026 effe.exe and Wardeye contributors
 //
 // The model manifests the bench reads (<id>.bench.json, listed by models/index.json), written by whoever exports
 // the ONNX files. This is not the extension's manifest.json. Parsing is strict: a manifest that does not say
