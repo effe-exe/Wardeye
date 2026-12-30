@@ -2,7 +2,7 @@
 
 **Status: sent on 30 September 2026, in Riot's review.** Wardeye is registered in the Developer Portal as a production product for Riftbound. Its product URL, [effe-exe.github.io](https://effe-exe.github.io), is verified ([D-027](decisions.md#d-027-wardeyes-own-page-at-effe-exegithubio)). The Chrome Web Store alpha went through the store's review at the same time and is [live](https://chromewebstore.google.com/detail/wardeye/hjglackjofehdfecoeehbdmbobafbjhn) ([D-025](decisions.md#d-025-release-on-the-chrome-web-store-now-and-apply-to-riot-in-parallel)), as the application said it would be.
 
-Why apply: Riot's Riftbound policy asks every product that serves players to register, commercial or not, and an approved key is the only way to take card data from the Riot API. Wardeye applies as what it is: a free, non-commercial community project by effe.exe ([D-024](decisions.md#d-024-wardeye-has-its-own-brand-book)). It is not a Gradeon product, and it keeps a business out of it, because Riot's fan-content policy (the Legal Jibber Jabber, LJJ) counts "any Project that involves a business or legal entity" as commercial, even a free one.
+Why apply: Riot's Riftbound policy asks every product that serves players to register, commercial or not, and an approved key is the only way to take card data from the Riot API. Wardeye applies as what it is: a free, non-commercial community project by effe.exe ([D-024](decisions.md#d-024-wardeye-has-its-own-brand-book)). It keeps a business out of it, because Riot's fan-content policy (the Legal Jibber Jabber, LJJ) counts "any Project that involves a business or legal entity" as commercial, even a free one.
 
 Until a key is approved, Wardeye stays as it is ([D-015](decisions.md#d-015-no-riot-api-no-riot-assets-distributed), [08 §8.2](research/08-legal-and-policy.md#82-riot-games-policies)). This is a risk analysis, not legal advice. The live pages: [the Riftbound page](https://developer.riotgames.com/docs/riftbound), [the Riftbound policy](https://developer.riotgames.com/policies/riftbound), [product registration](https://developer.riotgames.com/docs/portal), [site verification](https://developer.riotgames.com/how-to-verify-site.html) and [the LJJ](https://www.riotgames.com/en/legal).
 
@@ -27,13 +27,13 @@ The Riot API has one Riftbound content API, `riftbound-content-v1`. Its `GET /ri
 | Product Game Focus | Riftbound |
 | Are you organizing tournaments? | No |
 
-Riot accepts a prototype or a detailed mock-up if it "clearly express[es] your product's purpose and the user flow". The page shows the flow; the demo video ([shot list](wardeye-page-brief.md#demo-video-shot-list-60-to-90-s)) goes on it once it is recorded.
+Riot accepts a prototype or a detailed mock-up if it "clearly express[es] your product's purpose and the user flow". The page shows the flow; the demo video goes on it once it is recorded.
 
-## The description, as prepared (1,443 characters)
+## The description, as prepared (shortened since)
 
 > Wardeye is a free, open-source Chrome and Edge extension for people watching Riftbound on Twitch, live or on replay. It recognises the face-up cards on the table in the video; pointing at one shows its name and image. A side panel lists each player's cards and the plays. It never records or re-hosts video.
 >
-> I'm effe.exe, an individual developer; this is a free community project. I also make Gradeon, a card pre-grading app, but Wardeye is not a Gradeon product: no ads, paid features, accounts or upsell.
+> I'm effe.exe, an individual developer; this is a free community project. It has no ads, paid features, accounts or upsell.
 >
 > API: riftbound-content-v1 only. Card names, text (official English) and art are what a viewer sees on a card; the art also builds the recognition index, rebuilt each set. The key stays on my caching server, never in the extension.
 >
@@ -51,7 +51,7 @@ Riot accepts a prototype or a detailed mock-up if it "clearly express[es] your p
 
 > **Wardeye** is a free, open-source browser extension (Chrome and Edge, desktop) for people watching Riftbound on Twitch, live or on replay. While the video plays, it recognises the face-up cards on the table in the broadcast picture and outlines them. The viewer points at a card to see its name and card image. A side panel shows each player's face-up cards and the plays as they happen; on a replay, clicking a play jumps the video to it. It draws on top of the official Twitch player and never records, re-hosts or re-streams the video.
 >
-> **The maker.** effe.exe makes Wardeye as a free community project. He also makes Gradeon, a card pre-grading app, but Wardeye is not a Gradeon product: no ads, no paid features, no account, no upsell.
+> **The maker.** effe.exe makes Wardeye as a free community project. It has no ads, no paid features, no account, no upsell.
 >
 > **How it will use the API.**
 > - The only API: `riftbound-content-v1`.
@@ -94,7 +94,7 @@ Riot invites questions about grey areas. The description asks the first three in
 1. **The category.** An overlay for spectators of broadcasts and replays is not a deckbuilder or a card library, the approved examples. Does it fit, and on which terms?
 2. **Recognition from the video itself.** Wardeye recognises the cards shown in the broadcast picture on the viewer's computer. Is the broadcast video an acceptable source next to the Riot API? The card names and art it shows would come from the API.
 3. **The models.** The recognition models were trained on the official card art and on frames of public broadcasts. How does Riot want the art sourced (through the API, we assume), and may the broadcast frames be used for training?
-4. **The maker.** Wardeye is effe.exe's community project. He also runs Gradeon, a company; the demo page is hosted on gradeon.ai, and the README credits Gradeon as the maker's other work. Wardeye is not a Gradeon product, has no ads, sales or upsell, and is free for everyone. Is that acceptable?
+4. **The maker.** Wardeye is effe.exe's community project. It has no ads, sales or upsell, and is free for everyone. Is that acceptable?
 
 ## Updates to send
 
@@ -106,4 +106,4 @@ Riot asks for registrations to be kept current. What to add to the product's des
 
 - [D-015](decisions.md#d-015-no-riot-api-no-riot-assets-distributed) is superseded: card data and art come from the Riot API, and nothing else.
 - The key stays on a small server that the extension asks for card data, as [D-011](decisions.md#d-011-card-data-and-art-come-only-from-the-riot-api) planned, because "Your API key may not be included in your code".
-- Wardeye stays the Maintainer's community project, free for everyone, and never a Gradeon product ([D-024](decisions.md#d-024-wardeye-has-its-own-brand-book)). Never state or imply Riot's endorsement or approval. Keep the notice.
+- Wardeye stays the Maintainer's community project, free for everyone, and never a company's product ([D-024](decisions.md#d-024-wardeye-has-its-own-brand-book)). Never state or imply Riot's endorsement or approval. Keep the notice.

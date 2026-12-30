@@ -20,7 +20,7 @@ Then, on GitHub:
 5. **Settings → Code security → Private vulnerability reporting:** on. [SECURITY.md](../SECURITY.md) sends reports there.
 6. **The CLA bot** ([.github/workflows/cla.yml](../.github/workflows/cla.yml)) keeps its signatures on the `cla-signatures` branch; it needs Actions to have read and write access (it asks for `contents: write` and `pull-requests: write`).
 7. **Branch protection** for `main` (pull requests and passing checks) once other people contribute.
-8. Add the repository's link to the web page ([brief](wardeye-page-brief.md), section 8).
+8. Add the repository's link to the web page.
 
 ## B. The Chrome Web Store release
 
@@ -28,7 +28,7 @@ Then, on GitHub:
 
 Now, while Riot reviews the application ([D-025](decisions.md#d-025-release-on-the-chrome-web-store-now-and-apply-to-riot-in-parallel)). The store build:
 - is standalone only: no companion mode and no access to `127.0.0.1`;
-- carries the models ([D-022](decisions.md#d-022-free-for-everyone-closed-weights-a-showcase-for-gradeon)) and the embedding index keyed by printing id, and no card image or card text ([D-015](decisions.md#d-015-no-riot-api-no-riot-assets-distributed)): names, types and images load from Riot's public card gallery as the viewer watches;
+- carries the models ([D-022](decisions.md#d-022-free-for-everyone-closed-weights)) and the embedding index keyed by printing id, and no card image or card text ([D-015](decisions.md#d-015-no-riot-api-no-riot-assets-distributed)): names, types and images load from Riot's public card gallery as the viewer watches;
 - is one zip with the manifest at its root, as the store takes it;
 - links this [privacy policy](PRIVACY.md) at a public URL (the file on GitHub once the repository is public).
 

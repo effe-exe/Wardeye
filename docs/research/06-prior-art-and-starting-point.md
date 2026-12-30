@@ -46,7 +46,7 @@ The synthetic-data recipe comes from a small canon: *Cut, Paste and Learn* (arXi
 
 ## 6.4 Starting point: the Maintainer's card-recognition work
 
-Wardeye does not start from zero. The Maintainer's TCG pre-grading app, [Gradeon](https://gradeon.ai), already recognises single cards in phone photos across several games, Riftbound included. From that work, Wardeye inherits, re-published here under the AGPL as each piece is ported ([ROADMAP](../ROADMAP.md)):
+Wardeye does not start from zero. The Maintainer's earlier work already recognises single cards in phone photos across several games, Riftbound included. From that work, Wardeye inherits, re-published here under the AGPL as each piece is ported ([ROADMAP](../ROADMAP.md)):
 
 - **Catalogue tooling:** bulk sync, image caching and incremental refresh. For Wardeye the source is Riot's public card gallery, and nothing is redistributed ([D-015](../decisions.md#d-015-no-riot-api-no-riot-assets-distributed)).
 - **A metric-learning trainer** for card-specific embeddings: contrastive loss with a negatives queue, augmentations modelled on the real domain gap, and model selection on real data every epoch.
@@ -60,9 +60,9 @@ Wardeye does not start from zero. The Maintainer's TCG pre-grading app, [Gradeon
 
 **What does not carry over:**
 
-- Gradeon's users' photos, and anything trained on them.
+- Other people's photos, and anything trained on them.
 - Model weights whose licence forbids redistribution or commercial use.
-- Gradeon's services and keys.
+- Any other project's services and keys.
 
 ## Sources
 

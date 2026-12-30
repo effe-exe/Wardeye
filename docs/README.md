@@ -10,7 +10,6 @@ What each document is for. Code-level notes live next to the code, in each app's
 | [PRIVACY.md](PRIVACY.md) | The privacy policy: what the extension reads, and that nothing leaves the viewer's machine |
 | [releasing.md](releasing.md) | How a version is built, checked and published on the Chrome Web Store and GitHub |
 | [riot-application.md](riot-application.md) | What Riot was told about Wardeye when applying for an app key |
-| [wardeye-page-brief.md](wardeye-page-brief.md) | The brief for Wardeye's web page |
 | [research/](research/README.md) | The research before the build: the game, the vision pipeline, models and licences, data, delivery, prior art, legal, risks |
 | [reports/](reports/) | Measured results, milestone by milestone: [M0 spike](reports/m0-spike.md), [M1 synthetic boards](reports/m1-synth-v0.md), [M1 detector](reports/m1-detector-v0.md), [M2 decklist prior](reports/m2-decklist-prior.md) |
 

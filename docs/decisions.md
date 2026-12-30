@@ -6,7 +6,7 @@ Short records of settled decisions. The date is when a decision was taken, **Sta
 
 ### D-001: AGPL-3.0-only plus a CLA
 
-- **Date:** 2026-09-26. **Status:** accepted. Its commercial part (the dual-licence option) is superseded by [D-022](#d-022-free-for-everyone-closed-weights-a-showcase-for-gradeon).
+- **Date:** 2026-09-26. **Status:** accepted. Its commercial part (the dual-licence option) is superseded by [D-022](#d-022-free-for-everyone-closed-weights).
 - **Decision:** All code is licensed under the GNU AGPL-3.0-only. Contributors sign a CLA that grants the Maintainer the right to relicense, including commercially. The name and logo are covered by a separate [trademark policy](../TRADEMARKS.md).
 - **Why:** the project should be genuinely open source and welcoming to contributors, while nobody can take it closed and sell it as a service, and the Maintainer keeps the option of a commercial dual-licence. See [07](research/07-licensing-and-governance.md).
 
@@ -125,11 +125,11 @@ Short records of settled decisions. The date is when a decision was taken, **Sta
 
 ### D-020: The product is called Wardeye
 
-- **Date:** 2026-09-29. **Status:** accepted; the Maintainer chose it. A trademark search must clear it before the public launch. Supersedes the working name of [D-010](#d-010-rifteye-is-a-working-name). Its look (Gradeon's tokens and Space Mono) is superseded by [D-024](#d-024-wardeye-has-its-own-brand-book).
+- **Date:** 2026-09-29. **Status:** accepted; the Maintainer chose it. A trademark search must clear it before the public launch. Supersedes the working name of [D-010](#d-010-rifteye-is-a-working-name). Its look (its first tokens and Space Mono) is superseded by [D-024](#d-024-wardeye-has-its-own-brand-book).
 - **Decision:** "Wardeye" replaces "RiftEye" in everything a user sees: the extension, the README and the store listing.
   - The code's internal names (`rifteye_ml`, `@rifteye/*`, `RIFTEYE_*`) change in one mechanical pass before the repository goes public.
-  - The extension takes Gradeon's look: the near-black palette, the brand purple `#6153CC` and Space Mono (SIL Open Font License).
-  - The README credits the Maintainer, who also makes Gradeon.
+  - The extension's look: a near-black palette, the brand purple `#6153CC` and Space Mono (SIL Open Font License).
+  - The README credits the Maintainer.
 - **Why:**
   - In MOBAs a ward is what gives you vision, so players get the nod. Yet "ward" is a plain English word (to watch over, to guard), not a Riot term. The name uses no Riot mark, as D-010 asked and as Riot's policy forbids ([08 §8.2](research/08-legal-and-policy.md#82-riot-games-policies)).
   - A web search on 2026-09-29 found nothing called Wardeye; the nearest are browser security extensions called Ward and Warden. That is not a trademark search.
@@ -137,21 +137,21 @@ Short records of settled decisions. The date is when a decision was taken, **Sta
 
 ### D-021: Apply to Riot for a Riftbound app key
 
-- **Date:** 2026-09-29. **Status:** accepted; the application was sent on 2026-09-30 and is in Riot's review ([riot-application.md](riot-application.md)). Amended by [D-024](#d-024-wardeye-has-its-own-brand-book): Wardeye is never presented as Gradeon's, key or no key. Amended by [D-025](#d-025-release-on-the-chrome-web-store-now-and-apply-to-riot-in-parallel): the release no longer waits for the answer.
+- **Date:** 2026-09-29. **Status:** accepted; the application was sent on 2026-09-30 and is in Riot's review ([riot-application.md](riot-application.md)). Amended by [D-024](#d-024-wardeye-has-its-own-brand-book): Wardeye is never presented as a company's, key or no key. Amended by [D-025](#d-025-release-on-the-chrome-web-store-now-and-apply-to-riot-in-parallel): the release no longer waits for the answer.
 - **Decision:** Apply as a free spectator companion. Once a key is approved:
   - it supersedes [D-015](#d-015-no-riot-api-no-riot-assets-distributed): card data and art come from the Riot API, through a small server that holds the key (as [D-011](#d-011-card-data-and-art-come-only-from-the-riot-api) had it);
-  - the extension may be presented as Gradeon's.
+  - the extension may be presented as a company's.
   Until then the project stays a free, non-commercial community project, and the README only credits the Maintainer.
 - **Why:** Riot's policy counts "any Project that involves a business or legal entity" as commercial, even a free one. Its route for a commercial project without a written licence is an approved API key (LJJ §2; [08 §8.2](research/08-legal-and-policy.md#82-riot-games-policies)).
 
-### D-022: Free for everyone, closed weights, a showcase for Gradeon
+### D-022: Free for everyone, closed weights
 
-- **Date:** 2026-09-29. **Status:** accepted. Supersedes the commercial part of [D-001](#d-001-agpl-30-only-plus-a-cla) and the sustainability model in [07 §7.7](research/07-licensing-and-governance.md#77-sustainability-model). How it credits Gradeon is amended by [D-024](#d-024-wardeye-has-its-own-brand-book). The extension's package is offered on GitHub too ([D-035](#d-035-each-releases-zip-is-on-github-too)).
+- **Date:** 2026-09-29. **Status:** accepted. Supersedes the commercial part of [D-001](#d-001-agpl-30-only-plus-a-cla) and the sustainability model in [07 §7.7](research/07-licensing-and-governance.md#77-sustainability-model). How it credits the maker is amended by [D-024](#d-024-wardeye-has-its-own-brand-book). The extension's package is offered on GitHub too ([D-035](#d-035-each-releases-zip-is-on-github-too)).
 - **Decision:**
   - The project is free for everyone. It offers no commercial licences, no paid tiers and no paid services.
   - The code stays AGPL-3.0-only, and contributors still sign the CLA, which keeps the licensing in one hand. [D-002](#d-002-permissive-dependencies-only)'s permissive-only rule stays for the same reason.
   - The trained weights, and the data made from card art and broadcasts, are not published and are not open source. They ship only inside the extension. (From [D-038](#d-038-the-models-are-downloaded-the-first-time-not-shipped-in-the-zip), the extension downloads them the first time instead; the terms are the same.)
-  - Beyond its users, the project shows Gradeon's work on card recognition. The README credits the Maintainer and Gradeon; presenting the tool as Gradeon's waits for [D-021](#d-021-apply-to-riot-for-a-riftbound-app-key).
+  - The README credits the Maintainer.
 - **Why:** the Maintainer's decision. Free and non-commercial also fits Riot's rules: the Legal Jibber Jabber's non-commercial licence, and the developer policies' "Charge money for your app or provide exclusive access" on the list of things not to do.
 
 ### D-023: In the browser, the detector runs in float32 and the embedder in float16
@@ -162,10 +162,10 @@ Short records of settled decisions. The date is when a decision was taken, **Sta
 
 ### D-024: Wardeye has its own brand book
 
-- **Date:** 2026-09-29. **Status:** accepted; the Maintainer's brand book (alpha, September 2026), kept as [assets/brand/README.md](../assets/brand/README.md). Supersedes the look in [D-020](#d-020-the-product-is-called-wardeye), and how [D-021](#d-021-apply-to-riot-for-a-riftbound-app-key) and [D-022](#d-022-free-for-everyone-closed-weights-a-showcase-for-gradeon) present Gradeon.
+- **Date:** 2026-09-29. **Status:** accepted; the Maintainer's brand book (alpha, September 2026), kept as [assets/brand/README.md](../assets/brand/README.md). Supersedes the look in [D-020](#d-020-the-product-is-called-wardeye), and how [D-021](#d-021-apply-to-riot-for-a-riftbound-app-key) and [D-022](#d-022-free-for-everyone-closed-weights) credit the maker.
 - **Decision:**
   - Wardeye has its own identity: the ward mark with a Space Grotesk wordmark; a violet primary (`#8B7CF6`) on near-black (`#0A0A0B`); Space Grotesk, Inter and JetBrains Mono; soft corners, hairline borders, restrained motion; a precise, calm voice. The one-liner is "Place the ward. See the table."
-  - It inherits Gradeon's dark-first system, but it is a separate community project by the same maker, credited as "by effe.exe, who also makes Gradeon". It is never presented as a Gradeon product.
+  - It is a community project, credited as "by effe.exe". It is never presented as a company's product.
   - The code's internal names (`rifteye_ml`, `@rifteye/*`, `RIFTEYE_*`, `~/rifteye-data`) may stay, as the book allows; the mechanical pass that [D-020](#d-020-the-product-is-called-wardeye) planned before going public is no longer required. Public copy never says RiftEye.
   - Where the brand book's draft and the facts differ, the repository keeps the facts: the weights are not published (D-022), so no copy says "no closed models"; and public copy says "in MOBAs" where the book names League of Legends, which keeps Riot's names out of the brand.
 - **Why:** one look across the extension, the tools, the README and the web page. And a community project by a person, not a company, fits Riot's Legal Jibber Jabber, which counts any project that involves a business as commercial.
@@ -195,7 +195,6 @@ Short records of settled decisions. The date is when a decision was taken, **Sta
 - **Date:** 2026-09-30. **Status:** accepted; the Maintainer's decision. The product URL of the Riot application ([D-021](#d-021-apply-to-riot-for-a-riftbound-app-key)).
 - **Decision:** Wardeye's page is [effe-exe.github.io](https://effe-exe.github.io), a GitHub Pages site built from the repository [effe-exe/effe-exe.github.io](https://github.com/effe-exe/effe-exe.github.io). It is the product URL registered with Riot, and Riot's `riot.txt` check file lives at its root.
   - **What it is:** plain HTML in the brand book's look ([D-024](#d-024-wardeye-has-its-own-brand-book)), with no scripts and no trackers. Its illustration is drawn: no broadcast footage, card art or Riot logos ([D-006](#d-006-no-third-party-media-in-git)). Riot's notice is in the footer.
-  - **The page at gradeon.ai/wardeye** stays the maker's other page about Wardeye ([brief](wardeye-page-brief.md)). Like everything else, it presents Wardeye as a community project, not a Gradeon product.
 - **Why:** Riot checks that a product's site is the applicant's with a `riot.txt` file at the root of its domain. A GitHub Pages user site takes that file for free, where the Framer site needs a paid plan. It also keeps the registered URL off a company's site, as [D-024](#d-024-wardeye-has-its-own-brand-book) and the LJJ's business rule ask.
 
 ### D-028: The table's layout is a guide, not a rule
@@ -270,9 +269,9 @@ Short records of settled decisions. The date is when a decision was taken, **Sta
 
 ### D-035: Each release's zip is on GitHub too
 
-- **Date:** 2026-10-03. **Status:** accepted; the Maintainer's decision ("add the latest zip on GitHub for developers"). Refines [D-022](#d-022-free-for-everyone-closed-weights-a-showcase-for-gradeon).
+- **Date:** 2026-10-03. **Status:** accepted; the Maintainer's decision ("add the latest zip on GitHub for developers"). Refines [D-022](#d-022-free-for-everyone-closed-weights).
 - **Decision:** Every version's store zip is attached to its GitHub release. Unzipped and loaded in Developer mode, it is the extension the store gets, for developers and for anyone who wants a version before the store has approved it. It does not update itself.
-  - **The models inside stay closed** ([D-022](#d-022-free-for-everyone-closed-weights-a-showcase-for-gradeon)): they are not under the AGPL, all rights are reserved, and they may be used only to run Wardeye. Each release's notes say so.
+  - **The models inside stay closed** ([D-022](#d-022-free-for-everyone-closed-weights)): they are not under the AGPL, all rights are reserved, and they may be used only to run Wardeye. Each release's notes say so.
 - **Why:** The store reviews every update, which takes days, and developers want the newest build, or a fixed copy of one. The models already reach everyone inside the store package, which anyone can download, so nothing new is exposed. Saying the terms where the zip is keeps the weights' status plain.
 
 ### D-036: A second outline of a card is no play
@@ -309,7 +308,7 @@ Short records of settled decisions. The date is when a decision was taken, **Sta
 
 ### D-038: The models are downloaded the first time, not shipped in the zip
 
-- **Date:** 2026-10-12. **Status:** accepted; the Maintainer's decision ("go with dynamic model loading"). Amends how [D-022](#d-022-free-for-everyone-closed-weights-a-showcase-for-gradeon)'s weights reach the viewer; their terms do not change. The host is Hugging Face (the Maintainer's choice, "go with hugging face").
+- **Date:** 2026-10-12. **Status:** accepted; the Maintainer's decision ("go with dynamic model loading"). Amends how [D-022](#d-022-free-for-everyone-closed-weights)'s weights reach the viewer; their terms do not change. The host is Hugging Face (the Maintainer's choice, "go with hugging face").
 - **Decision:**
   - **The zip does not hold the models.** `standalone.json` lists each one under `downloads`: an https address, its sha256 and its size (`pack.mjs --models-url`).
   - **The first time the engine needs a model, it downloads it, checks its size and hash, and keeps it** in the browser's Cache Storage under its hash (`apps/extension/src/downloads.ts`). From then on it is read from there, with no network.

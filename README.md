@@ -11,7 +11,7 @@
 
 Wardeye is the ward you place on a Riftbound stream. Point at any card on the table to see its name and official image, as the video plays, live or on replay. It works from the video alone, in your browser: no video leaves your computer.
 
-It is made by effe.exe, who also makes [Gradeon](https://gradeon.ai), the AI card pre-grading app. Wardeye shares Gradeon's dark look; it is not a Gradeon product.
+It is a community project by effe.exe.
 
 [![How Wardeye works: a walkthrough in 1:21](https://github.com/effe-exe/wardeye/releases/download/v0.2.2/wardeye-walkthrough.jpg)](https://github.com/effe-exe/wardeye/releases/download/v0.2.2/wardeye-walkthrough-16x9.mp4)
 
@@ -30,7 +30,7 @@ Wardeye comes from the Chrome Web Store: **[Add Wardeye to Chrome](https://chrom
 
 You need desktop Chrome or Edge, version 137 or newer. A recent graphics chip (WebGPU) makes it fast; without one it runs on the processor, much more slowly. The second line of its badge says which.
 
-**From source?** A build from this repository has the whole extension but not the trained models, which reach you only through the extension's package (the store version and the zip of each release, which from version 0.4 downloads them the first time it reads a video) ([D-022](docs/decisions.md#d-022-free-for-everyone-closed-weights-a-showcase-for-gradeon)). On its own it cannot read a table; see [For developers](#for-developers).
+**From source?** A build from this repository has the whole extension but not the trained models, which reach you only through the extension's package (the store version and the zip of each release, which from version 0.4 downloads them the first time it reads a video) ([D-022](docs/decisions.md#d-022-free-for-everyone-closed-weights)). On its own it cannot read a table; see [For developers](#for-developers).
 
 ## Use it
 
@@ -127,7 +127,7 @@ Cards are small on stream (roughly 70–140 px tall at 1080p) and their text is 
 1. **Public information only.** Hand cams, face-down cards and hidden deck contents are never processed. Wardeye sees only what the broadcast already shows, and a published decklist only helps name what is face up.
 2. **Local first.** Inference runs in the viewer's browser, on WebGPU with a WASM fallback. No video leaves the machine.
 3. **Measured, not claimed.** Every model comes with results on real broadcasts it was not trained on.
-4. **Open and clean.** AGPL code, permissively licensed dependencies and base models, no hidden telemetry. The trained weights ship inside the extension but are not published ([D-022](docs/decisions.md#d-022-free-for-everyone-closed-weights-a-showcase-for-gradeon)).
+4. **Open and clean.** AGPL code, permissively licensed dependencies and base models, no hidden telemetry. The trained weights ship inside the extension but are not published ([D-022](docs/decisions.md#d-022-free-for-everyone-closed-weights)).
 5. **No footage, card art or card text in Wardeye.** Card data comes from Riot's public card gallery, in your browser. Broadcasts belong to their organisers.
 
 ## For developers
@@ -138,7 +138,7 @@ npm run test:e2e                      # browser tests, with stand-in models
 cd ml && pip install -e '.[dev]' && pytest -q
 ```
 
-The trained models are not in the repository ([D-022](docs/decisions.md#d-022-free-for-everyone-closed-weights-a-showcase-for-gradeon)): the store version carries them. A build from source has the whole extension but no models, and every test runs on stand-ins. The `ml/` tools include a companion runner used in development ([apps/extension](apps/extension/README.md)). See [CONTRIBUTING.md](CONTRIBUTING.md).
+The trained models are not in the repository ([D-022](docs/decisions.md#d-022-free-for-everyone-closed-weights)): the store version carries them. A build from source has the whole extension but no models, and every test runs on stand-ins. The `ml/` tools include a companion runner used in development ([apps/extension](apps/extension/README.md)). See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ```
 apps/extension     the Chrome and Edge extension: the overlay and the in-browser engine host
@@ -168,12 +168,12 @@ Wardeye was called RiftEye until September 2026 ([D-020](docs/decisions.md#d-020
 
 ## Contributing
 
-Contributions are welcome: bug reports with a timestamp on a public VOD, broadcast layout presets, design critique, prior art. See [CONTRIBUTING.md](CONTRIBUTING.md). Contributors sign a [CLA](CLA.md) on their first pull request and keep the copyright to what they contribute. The project is free for everyone ([D-022](docs/decisions.md#d-022-free-for-everyone-closed-weights-a-showcase-for-gradeon)).
+Contributions are welcome: bug reports with a timestamp on a public VOD, broadcast layout presets, design critique, prior art. See [CONTRIBUTING.md](CONTRIBUTING.md). Contributors sign a [CLA](CLA.md) on their first pull request and keep the copyright to what they contribute. The project is free for everyone ([D-022](docs/decisions.md#d-022-free-for-everyone-closed-weights)).
 
 ## Licence
 
 - **Code:** [GNU AGPL-3.0-only](LICENSE). Free for everyone ([LICENSING.md](LICENSING.md)).
-- **Trained models:** not published and not open source. They ship only inside the extension ([D-022](docs/decisions.md#d-022-free-for-everyone-closed-weights-a-showcase-for-gradeon)).
+- **Trained models:** not published and not open source. They ship only inside the extension ([D-022](docs/decisions.md#d-022-free-for-everyone-closed-weights)).
 - **Fonts:** Space Grotesk, Inter and JetBrains Mono, under the SIL Open Font License 1.1 ([assets/brand/fonts](assets/brand/fonts)).
 - **Name and logo:** not covered by the AGPL. See [TRADEMARKS.md](TRADEMARKS.md).
 - **Governance:** see [GOVERNANCE.md](GOVERNANCE.md). Security reports: see [SECURITY.md](SECURITY.md).

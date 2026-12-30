@@ -8,7 +8,7 @@ Wardeye is a maintainer-led project.
 
 ## Licensing, stated plainly
 
-- The code is AGPL-3.0-only ([LICENSING.md](LICENSING.md)). The project is free for everyone, with no commercial licences, paid tiers or paid services ([D-022](docs/decisions.md#d-022-free-for-everyone-closed-weights-a-showcase-for-gradeon)).
+- The code is AGPL-3.0-only ([LICENSING.md](LICENSING.md)). The project is free for everyone, with no commercial licences, paid tiers or paid services ([D-022](docs/decisions.md#d-022-free-for-everyone-closed-weights)).
 - The trained model weights are not published.
 - Under the CLA, every contribution remains available under the AGPL-3.0, whatever else happens.
 

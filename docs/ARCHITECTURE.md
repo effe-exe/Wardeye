@@ -91,7 +91,7 @@ A cheap first layer that answers one question in real time: did the table change
 
 ### 3.3 Rectifier and orientation
 
-- Each box maps back to the **full-resolution** frame. For near-overhead cameras, an affine warp from the oriented box is enough. When the camera is tilted, a corner heatmap network predicts TL/TR/BR/BL inside the crop, and soft-argmax turns them into sub-pixel corners for a homography. The same architecture already works on phone photos of single cards in Gradeon.
+- Each box maps back to the **full-resolution** frame. For near-overhead cameras, an affine warp from the oriented box is enough. When the camera is tilted, a corner heatmap network predicts TL/TR/BR/BL inside the crop, and soft-argmax turns them into sub-pixel corners for a homography. The same architecture already works on phone photos of single cards.
 - The warp targets a canonical portrait size: 176×246, the 63×88 mm card ratio. Landscape card types (battlefields) are warped to the transposed size.
 - **Orientation** is ambiguous from the camera's point of view. The opponent's cards appear upside down and exhausted cards lie sideways. Rather than training a separate classifier, the matcher embeds all four 90° rotations in one batch and keeps the best score. The gallery is tiny, so this costs one batched forward pass.
 

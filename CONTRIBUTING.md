@@ -14,7 +14,7 @@ Before your first pull request can be merged, you sign the [Wardeye CLA](CLA.md)
 **What it means, in plain words** (the [CLA](CLA.md) itself is what counts):
 
 - **You keep the copyright** to your contribution.
-- You give the Maintainer a broad, permanent licence to use it, including under licences other than the AGPL-3.0. That keeps the project's licensing in one hand, so it can adapt without asking every contributor, for example to a platform's rules. The project itself is free for everyone ([D-022](docs/decisions.md#d-022-free-for-everyone-closed-weights-a-showcase-for-gradeon)).
+- You give the Maintainer a broad, permanent licence to use it, including under licences other than the AGPL-3.0. That keeps the project's licensing in one hand, so it can adapt without asking every contributor, for example to a platform's rules. The project itself is free for everyone ([D-022](docs/decisions.md#d-022-free-for-everyone-closed-weights)).
 - Whatever other licences the Maintainer offers, **the version you contributed to stays available under the AGPL-3.0**. That cannot be revoked.
 - You confirm the contribution is yours to give, for example that your employer does not own it.
 
@@ -31,7 +31,7 @@ These are the rules reviewers enforce most often.
 5. **Respect Riot's IP.** Never add card images or card text to the repository or to release assets; the extension loads them from Riot's public card gallery at display time. No cross-match statistics (play rates, win rates). No Riot logos ([D-015](docs/decisions.md#d-015-no-riot-api-no-riot-assets-distributed), [08](docs/research/08-legal-and-policy.md)).
 6. **Model changes need numbers.** A PR that changes a model or its pre-/post-processing includes a leaderboard row measured on the real test set. Maintainers run it for you if you do not have access ([04 §4.7](docs/research/04-data-and-evaluation.md#47-metrics-and-the-leaderboard)).
 7. **The brand.** Pages and the overlay use the brand book's tokens, fonts and logo ([assets/brand](assets/brand/README.md)), through `assets/brand/brand.mjs`; public copy says Wardeye.
-8. **The trained models are private** ([D-022](docs/decisions.md#d-022-free-for-everyone-closed-weights-a-showcase-for-gradeon)). Tests use stand-in models made at test time, and every test must pass without the private data; the maintainers run the checks that need the real models.
+8. **The trained models are private** ([D-022](docs/decisions.md#d-022-free-for-everyone-closed-weights)). Tests use stand-in models made at test time, and every test must pass without the private data; the maintainers run the checks that need the real models.
 9. **AI-assisted contributions are welcome.** You are responsible for them as for your own work: review them, test them, and make sure they do not reproduce code under incompatible licences. You sign the CLA for the whole pull request.
 
 ## 3. Pull requests

@@ -25,7 +25,7 @@ In MOBAs, a ward is what you place to gain vision. Wardeye brings that idea to R
 1. **Public information only.** Hand cams, face-down cards and hidden deck contents are never processed. Wardeye sees only what the broadcast already shows; a published decklist only helps name what is face up ([D-026](../../docs/decisions.md#d-026-legends-and-published-decklists-narrow-the-search-and-never-reveal-anything)).
 2. **Local first.** Inference runs in the viewer's browser, with WebGPU and a WASM fallback. No video leaves the machine.
 3. **Measured, not claimed.** Every model ships with results on real broadcasts it was not trained on. Accuracy is reported, not marketed.
-4. **Open and clean.** AGPL code. Permissively licensed dependencies and base models only. No hidden telemetry. The trained weights ship inside the extension but are not published ([D-022](../../docs/decisions.md#d-022-free-for-everyone-closed-weights-a-showcase-for-gradeon)).
+4. **Open and clean.** AGPL code. Permissively licensed dependencies and base models only. No hidden telemetry. The trained weights ship inside the extension but are not published ([D-022](../../docs/decisions.md#d-022-free-for-everyone-closed-weights)).
 5. **No footage, art or card text in Wardeye.** Card data comes from Riot's public card gallery, in the browser. Broadcasts belong to their organisers.
 
 ## 3. Logo
@@ -50,7 +50,7 @@ The SVGs are drawn from the brand book's own vectors, and the wordmark's letters
 
 ## 4. Colour
 
-Wardeye inherits Gradeon's dark-first system. Near-black surfaces, high-contrast text and a single violet primary keep the UI calm, so the card previews and the timeline stay the focus. The tokens live in [`tokens.css`](tokens.css).
+Wardeye is dark first. Near-black surfaces, high-contrast text and a single violet primary keep the UI calm, so the card previews and the timeline stay the focus. The tokens live in [`tokens.css`](tokens.css).
 
 | Token | Value | Use |
 |---|---|---|
@@ -136,10 +136,10 @@ The product lives on top of the Twitch and YouTube players, so it stays minimal 
 - **The extension**, the main surface: the mark in the toolbar and on the player control; the card previews and the timeline in the full colour system; the overlay in the dark theme only.
 - **Documentation and the README:** Markdown first, the lockup in the header, Space Grotesk for titles and Inter for body where HTML allows. Link to this book and the principles.
 - **GitHub:** the repository is `wardeye` (older `rifteye` paths may remain). The description is the one-liner. The social preview: the dark background, the lockup and the one-liner.
-- **The web page:** Gradeon's dark layout: a near-black background, violet calls to action, generous space, short sentences, an alpha badge.
+- **The web page:** a near-black background, violet calls to action, generous space, short sentences, an alpha badge.
 - **Social:** the avatar is the mark on dark or on primary; banners carry the mark, the wordmark and the one-liner.
 
-**Gradeon.** Wardeye wears Gradeon's look: the same dark base, the same violet family, the same calm technical voice. It is a separate community project by the same maker. Say so ("by effe.exe, who also makes Gradeon"); never present Wardeye as a Gradeon product.
+**Credit.** Wardeye is a community project "by effe.exe". Never present it as a company's product.
 
 ## 10. Do and don't
 
@@ -150,7 +150,7 @@ The product lives on top of the Twitch and YouTube players, so it stays minimal 
 | Keep overlays translucent; let the stream lead | Process hand cams, face-down cards or private deck data |
 | Say "alpha" and name the current milestone | Upload or store broadcast video |
 | Load card art only from Riot's public gallery | Reintroduce the name RiftEye in public copy |
-| Credit organisers and streamers when showing footage | Use Gradeon's name as if Wardeye were a Gradeon product |
+| Credit organisers and streamers when showing footage | Present Wardeye as a company's product |
 
 ## 11. Files
 

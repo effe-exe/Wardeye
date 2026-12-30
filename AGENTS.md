@@ -1,8 +1,7 @@
 # Wardeye: notes for coding agents (and people)
 
 Wardeye is a free, open-source Chrome and Edge extension that names the face-up cards on the table in Riftbound
-Twitch streams, live, in the viewer's browser. It is on the Chrome Web Store. It is a community project by effe.exe,
-not a Gradeon product.
+Twitch streams, live, in the viewer's browser. It is on the Chrome Web Store. It is a community project by effe.exe.
 
 This file is the one set of instructions for every coding agent (`CLAUDE.md` points here). People: start with
 [CONTRIBUTING.md](CONTRIBUTING.md), whose "Finding your way around" shows how a frame travels through the code.
