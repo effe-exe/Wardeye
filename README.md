@@ -19,16 +19,18 @@ It is a community project by effe.exe.
 
 ## Install
 
-Wardeye comes from the Chrome Web Store: **[Add Wardeye to Chrome](https://chromewebstore.google.com/detail/wardeye/hjglackjofehdfecoeehbdmbobafbjhn)**. The store has version 0.2.3.
+Wardeye comes from its [releases on GitHub](https://github.com/effe-exe/Wardeye/releases/latest). It is no longer on the Chrome Web Store.
 
-- **Chrome:** open [Wardeye's page in the Chrome Web Store](https://chromewebstore.google.com/detail/wardeye/hjglackjofehdfecoeehbdmbobafbjhn) and click **Add to Chrome**.
-- **Edge:** open the same page in Edge. Edge asks once to **Allow extensions from other stores**; allow it, then click **Get**.
-- **Pin it** (optional): click the puzzle-piece icon in the toolbar, then the pin next to Wardeye. Its toolbar button turns it off and on.
-- **From GitHub, in Developer mode:** each [release](https://github.com/effe-exe/wardeye/releases/latest) has the extension's zip, the same package the store gets, often days before the store has it. Unzip it, open `chrome://extensions` (or `edge://extensions`), turn on **Developer mode**, click **Load unpacked** and choose the folder. It does not update itself: install the next release when it comes. The models inside are not open source ([D-035](docs/decisions.md#d-035-each-releases-zip-is-on-github-too)).
+1. Download the extension's zip from the [latest release](https://github.com/effe-exe/Wardeye/releases/latest) and unzip it.
+2. Open `chrome://extensions` (or `edge://extensions`) and turn on **Developer mode**.
+3. Click **Load unpacked** and choose the folder.
+4. **Pin it** (optional): click the puzzle-piece icon in the toolbar, then the pin next to Wardeye. Its toolbar button turns it off and on.
+
+It does not update itself: install the next release if one comes. The models inside are not open source ([D-035](docs/decisions.md#d-035-each-releases-zip-is-on-github-too)).
 
 You need desktop Chrome or Edge, version 137 or newer. A recent graphics chip (WebGPU) makes it fast; without one it runs on the processor, much more slowly. The second line of its badge says which.
 
-**From source?** A build from this repository has the whole extension but not the trained models, which reach you only through the extension's package (the store version and the zip of each release, which from version 0.4 downloads them the first time it reads a video) ([D-022](docs/decisions.md#d-022-free-for-everyone-closed-weights)). On its own it cannot read a table; see [For developers](#for-developers).
+**From source?** A build from this repository has the whole extension but not the trained models, which reach you only through the extension's package (the zip of each release, which from version 0.4 downloads them the first time it reads a video) ([D-022](docs/decisions.md#d-022-free-for-everyone-closed-weights)). On its own it cannot read a table; see [For developers](#for-developers).
 
 ## Use it
 
@@ -162,7 +164,7 @@ Wardeye was called RiftEye until September 2026 ([D-020](docs/decisions.md#d-020
 | [Architecture](docs/ARCHITECTURE.md) | Components, data contracts, runtime topologies, sync, performance targets |
 | [Roadmap](docs/ROADMAP.md) | Milestones M0–M5 with measurable exit criteria |
 | [Decision log](docs/decisions.md) | What is settled and why |
-| [Releasing](docs/releasing.md) | Making the repository public; the Chrome Web Store release |
+| [Releasing](docs/releasing.md) | How a version was built, checked and released |
 
 ## Contributing
 
