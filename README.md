@@ -17,8 +17,6 @@ It is a community project by effe.exe.
 
 <sub>The walkthrough (1:21, no sound) downloads from the [0.2.2 release](https://github.com/effe-exe/wardeye/releases/tag/v0.2.2). Footage: Riftbound Regional Qualifier Barcelona, grand final, official broadcast.</sub>
 
-[Riftbound Zone](https://riftbound.zone), the Italian Riftbound community, supports Wardeye. Read its article: [Wardeye: the free extension that tells you which cards are on the table while you watch Riftbound on Twitch](https://riftbound.zone/en/wardeye-chrome-extension-riftbound-cards-twitch/) ([also in Italian](https://riftbound.zone/wardeye-estensione-chrome-carte-riftbound-twitch/)).
-
 ## Install
 
 Wardeye comes from the Chrome Web Store: **[Add Wardeye to Chrome](https://chromewebstore.google.com/detail/wardeye/hjglackjofehdfecoeehbdmbobafbjhn)**. The store has version 0.2.3.
